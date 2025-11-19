@@ -2,8 +2,13 @@
 
 ## Assets
 ![Patscha Back.png](assets/Patscha%20Back.png)
+[Download Patscha Back.png](https://github.com/schaschjan/patschergonia/blob/ca27f5620f18ac4e966fafb3d3c74a95e8710603/assets/Patscha%20Back.png)
+
 ![Patscha Front black.png](assets/Patscha%20Front%20black.png)
+[Download Front black.png](https://github.com/schaschjan/patschergonia/blob/ca27f5620f18ac4e966fafb3d3c74a95e8710603/assets/Patscha%20Front%20black.png)
+
 ![Patscha Front white.png](assets/Patscha%20Front%20white.png)
+[Download Front white.png](https://github.com/schaschjan/patschergonia/blob/ca27f5620f18ac4e966fafb3d3c74a95e8710603/assets/Patscha%20Front%20white.png)
 
 ## Products Index
 
